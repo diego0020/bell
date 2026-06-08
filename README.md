@@ -17,3 +17,8 @@ This is a simple static web page that plays sounds when buttons are clicked. It 
 3. Click the "Play Random Sound" button to play a random sound.
 
 ## Folder Structure
+
+## License
+
+This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+See the `LICENSE` file for details.
